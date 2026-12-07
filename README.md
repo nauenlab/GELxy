@@ -47,6 +47,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Publications
 
-[Photopatterned control of hyaluronic acid matrix mechanical properties for mimicry of neuroanatomical cell distributions and guidance of cell growth]("https://iopscience.iop.org/article/10.1088/1758-5090/aeca7a")
+[Photopatterned control of hyaluronic acid matrix mechanical properties for mimicry of neuroanatomical cell distributions and guidance of cell growth](https://iopscience.iop.org/article/10.1088/1758-5090/aeca7a)
 
 
